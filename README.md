@@ -48,27 +48,27 @@ Genera el artefacto WAR en:
 
 1. Compilacion y despliegue en Tomcat:
 
-![Compilacion y despliegue en Tomcat](capturas/compila_y_despliega_tomcat.png)
+![Compilacion y despliegue en Tomcat](capturas/compila_y_despliega_tomcat.png?v=2)
 
 2. Catalogo con formulario y filtro:
 
-![Catalogo con formulario y filtro](capturas/catalogo_6_productos_formulario_y_filtro.png)
+![Catalogo con formulario y filtro](capturas/catalogo_6_productos_formulario_y_filtro.png?v=2)
 
 3. Filtro por categoria:
 
-![Filtro por categoria](capturas/filtro_categoria_perifericos.png)
+![Filtro por categoria](capturas/filtro_categoria_perifericos.png?v=2)
 
 4. Agregar producto al carrito (cantidad y subtotal):
 
-![Agregar producto al carrito](capturas/agregar_carrito_cantidad_y_subtotal.png)
+![Agregar producto al carrito](capturas/agregar_carrito_cantidad_y_subtotal.png?v=2)
 
 5. Mismo producto agregado dos veces incrementa cantidad a 2:
 
-![Cantidad incrementada a 2](capturas/mismo_producto_incrementa_cantidad_2.png)
+![Cantidad incrementada a 2](capturas/mismo_producto_incrementa_cantidad_2.png?v=2)
 
 6. Confirmacion de pedido:
 
-![Confirmacion de pedido](capturas/extra_confirmacion_pedido.png)
+![Confirmacion de pedido](capturas/extra_confirmacion_pedido.png?v=2)
 
 ## Convenciones aplicadas
 
