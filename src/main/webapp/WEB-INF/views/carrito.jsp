@@ -21,7 +21,7 @@
         </tr>
         </thead>
         <tbody>
-        <c:forEach var="item" items="${carrito}">
+        <c:forEach var="item" items="${items}">
             <tr>
                 <td>${item.producto.nombre}</td>
                 <td>${item.cantidad}</td>

@@ -4,9 +4,6 @@ public class CarritoItem {
     private Producto producto;
     private int cantidad;
 
-    public CarritoItem() {
-    }
-
     public CarritoItem(Producto producto, int cantidad) {
         this.producto = producto;
         this.cantidad = cantidad;
@@ -14,10 +11,6 @@ public class CarritoItem {
 
     public Producto getProducto() {
         return producto;
-    }
-
-    public void setProducto(Producto producto) {
-        this.producto = producto;
     }
 
     public int getCantidad() {
@@ -29,9 +22,6 @@ public class CarritoItem {
     }
 
     public double getSubtotal() {
-        if (producto == null) {
-            return 0.0;
-        }
         return producto.getPrecio() * cantidad;
     }
 }

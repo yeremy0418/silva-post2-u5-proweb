@@ -12,12 +12,12 @@
     <h1>Catalogo de Productos</h1>
 
     <form method="get" action="${pageContext.request.contextPath}/catalogo" class="filtros">
-        <input type="text" name="q" placeholder="Buscar por nombre" value="${param.q}">
-        <select name="categoria">
+        <input type="text" name="q" placeholder="Buscar por nombre" value="${busqueda}">
+        <select name="cat">
             <option value="">Todas las categorias</option>
-            <option value="Tecnologia">Tecnologia</option>
-            <option value="Hogar">Hogar</option>
-            <option value="Ropa">Ropa</option>
+            <c:forEach var="cat" items="${categorias}">
+                <option value="${cat}" ${cat == catActual ? 'selected' : ''}>${cat}</option>
+            </c:forEach>
         </select>
         <button type="submit">Buscar</button>
     </form>
@@ -41,7 +41,8 @@
                 <td>$ ${p.precio}</td>
                 <td>
                     <form method="post" action="${pageContext.request.contextPath}/carrito">
-                        <input type="hidden" name="productoId" value="${p.id}">
+                        <input type="hidden" name="accion" value="agregar">
+                        <input type="hidden" name="idProducto" value="${p.id}">
                         <input type="number" name="cantidad" value="1" min="1">
                         <button type="submit">Agregar</button>
                     </form>
