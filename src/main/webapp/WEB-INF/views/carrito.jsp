@@ -21,14 +21,23 @@
         </tr>
         </thead>
         <tbody>
-        <c:forEach var="item" items="${items}">
-            <tr>
-                <td>${item.producto.nombre}</td>
-                <td>${item.cantidad}</td>
-                <td>$ ${item.producto.precio}</td>
-                <td>$ ${item.subtotal}</td>
-            </tr>
-        </c:forEach>
+        <c:choose>
+            <c:when test="${empty items}">
+                <tr>
+                    <td colspan="4">El carrito esta vacio.</td>
+                </tr>
+            </c:when>
+            <c:otherwise>
+                <c:forEach var="item" items="${items}">
+                    <tr>
+                        <td>${item.producto.nombre}</td>
+                        <td>${item.cantidad}</td>
+                        <td>$ ${item.producto.precio}</td>
+                        <td>$ ${item.subtotal}</td>
+                    </tr>
+                </c:forEach>
+            </c:otherwise>
+        </c:choose>
         </tbody>
     </table>
 
@@ -37,6 +46,11 @@
     <form method="post" action="${pageContext.request.contextPath}/carrito">
         <input type="hidden" name="accion" value="confirmar">
         <button type="submit">Confirmar pedido</button>
+    </form>
+
+    <form method="post" action="${pageContext.request.contextPath}/carrito">
+        <input type="hidden" name="accion" value="limpiar">
+        <button type="submit">Limpiar carrito</button>
     </form>
 
     <a class="boton" href="${pageContext.request.contextPath}/catalogo">Volver al catalogo</a>
