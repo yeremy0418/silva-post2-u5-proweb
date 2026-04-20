@@ -47,17 +47,28 @@ Genera el artefacto WAR en:
 ## Checkpoints y evidencias
 
 1. Compilacion y despliegue en Tomcat:
-   - capturas/compila_y_despliega_tomcat.png
+
+![Compilacion y despliegue en Tomcat](capturas/compila_y_despliega_tomcat.png)
+
 2. Catalogo con formulario y filtro:
-   - capturas/catalogo_6_productos_formulario_y_filtro.png
+
+![Catalogo con formulario y filtro](capturas/catalogo_6_productos_formulario_y_filtro.png)
+
 3. Filtro por categoria:
-   - capturas/filtro_categoria_perifericos.png
+
+![Filtro por categoria](capturas/filtro_categoria_perifericos.png)
+
 4. Agregar producto al carrito (cantidad y subtotal):
-   - capturas/agregar_carrito_cantidad_y_subtotal.png
+
+![Agregar producto al carrito](capturas/agregar_carrito_cantidad_y_subtotal.png)
+
 5. Mismo producto agregado dos veces incrementa cantidad a 2:
-   - capturas/mismo_producto_incrementa_cantidad_2.png
+
+![Cantidad incrementada a 2](capturas/mismo_producto_incrementa_cantidad_2.png)
+
 6. Confirmacion de pedido:
-   - capturas/extra_confirmacion_pedido.png
+
+![Confirmacion de pedido](capturas/extra_confirmacion_pedido.png)
 
 ## Convenciones aplicadas
 
